@@ -1,0 +1,56 @@
+{
+  "name": "daxops-mcp",
+  "version": "0.1.0",
+  "description": "DaxOps MCP server - drive your DaxOps cloud account from Claude Code or any MCP client: build Power BI .pbix dashboards from your data, use the AI prompter, browse Solution starters, and manage saved dashboards, authenticated with your DaxOps license key.",
+  "type": "module",
+  "bin": {
+    "daxops-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepare": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "power-bi",
+    "mcp",
+    "daxops",
+    "dashboards",
+    "claude",
+    "model-context-protocol",
+    "pbix",
+    "ai-agent"
+  ],
+  "author": "DaxOps",
+  "license": "SEE LICENSE IN README",
+  "homepage": "https://daxops.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cyphonica/daxops-mcp.git"
+  },
+  "bugs": {
+    "url": "https://daxops.com/account"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
